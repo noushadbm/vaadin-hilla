@@ -1,0 +1,20 @@
+[
+  {
+    "route": "",
+    "flowLayout": false,
+    "params": {},
+    "title": "Home"
+  },
+  {
+    "route": "about",
+    "flowLayout": false,
+    "params": {},
+    "title": "About"
+  },
+  {
+    "route": "employees",
+    "flowLayout": false,
+    "params": {},
+    "title": "Employees"
+  }
+]
